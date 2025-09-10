@@ -1,0 +1,16 @@
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    #countdown {
+      color: #00eaff;
+      font-size: 60px;
+      text-align: center;
+      letter-spacing: 4px;
+    }
